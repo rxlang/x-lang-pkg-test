@@ -4,7 +4,9 @@
   "entry": "src/main.x",
   "export": "src/export.x",
   "deps": {},
-  "cxx": [],
+  "cxx": [
+    "pkgtest"
+  ],
   "description": "CI publish E2E test package (temporary)",
   "tags": [
     "e2e",
