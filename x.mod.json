@@ -1,0 +1,16 @@
+{
+  "name": "pkgtest",
+  "version": "0.1.0",
+  "entry": "src/main.x",
+  "export": "src/export.x",
+  "deps": {},
+  "cxx": [],
+  "description": "CI publish E2E test package (temporary)",
+  "tags": [
+    "e2e",
+    "ci",
+    "test"
+  ],
+  "repository": "https://github.com/rxlang/x-lang-pkg-test",
+  "scope": "rxlang"
+}
